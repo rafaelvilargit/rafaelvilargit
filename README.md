@@ -1,16 +1,19 @@
-## Hi there 👋
+# Rafael Vilar
 
-<!--
-**rafaelvilargit/rafaelvilargit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Infrastructure Engineer with 10+ years of experience in enterprise environments.
 
-Here are some ideas to get you started:
+## Focus
+- Infrastructure Automation
+- Cloud Engineering
+- Linux & Windows Servers
+- Operational Reliability
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+- Python
+- PowerShell
+- AWS / Azure
+- Linux
+- Windows Server
+
+## Current Goals
+Building automation-focused infrastructure solutions and expanding cloud engineering expertise.
